@@ -1,10 +1,10 @@
 #include <stdio.h>
 int main()
 {
-    // int a;
-    // char b;
-    // printf("size of a is = %d bytes\n", sizeof(a)); // this is the formula to calculate the size of any thing
-    // printf("size for char b is= %d bytes",sizeof (b));
+    int a;
+    char b;
+    printf("size of a is = %d bytes\n", sizeof(a)); // this is the formula to calculate the size of any thing
+    printf("size for char b is= %d bytes",sizeof (b));
 
 // 10100 = 20 (this is the binary no for the no 20)
 // for 25 is = 11001
