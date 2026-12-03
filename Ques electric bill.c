@@ -39,41 +39,7 @@ int main()
 
 
 
-// #include<stdio.h>
-// int main()
-// {
-//     //calculate amount
-    
-//     float bill,amount,totalbill,gst,dis;
-    
-//     printf("enter the bill=");
-//     scanf("%f",&bill);
-    
-//     if(bill<500)
-//     {
-//         gst=bill*0/100;
-//     }
-    
-//        else if(bill>=500 && bill<700)
-//        {
-//           gst=bill*12/100;
-//        }
-       
-//            else if(bill>=700 && bill<1000)
-//            {
-//                gst=bill*15/100;
-//            }
-           
-//               else
-//               {
-//                   gst=bill*18/100;
-//               }
-              
+
+
               
     
-//     amount=bill+gst;
-//     dis=amount*5/100;
-//     totalbill=amount-dis;
-    
-//     printf("total bill is %.3f",totalbill);
-// }
